@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.24.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_UOYH" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Sunday, October 01, 2024</Translation>
+      </Text>
+      <Text Id="__SingleUse_2JOT" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_I91Y" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">m</Translation>
+      </Text>
+      <Text Id="__SingleUse_G9HS" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">22.5</Translation>
+      </Text>
+      <Text Id="__SingleUse_5FED" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt;°</Translation>
+      </Text>
+      <Text Id="__SingleUse_12CN" Alignment="Center" TypographyId="Large">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_BK3C" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">1234</Translation>
+      </Text>
+      <Text Id="textDistance" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">1234</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q3EO" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">&lt;value&gt; mm</Translation>
+      </Text>
+      <Text Id="__SingleUse_JOLM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_RZ4A" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">2</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x30-0x7a" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WidgetWildcardCharacters="0123456789 :APM" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="0x30-0x7a" />
+  </Typographies>
+</TextDatabase>

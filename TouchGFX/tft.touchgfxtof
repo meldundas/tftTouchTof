@@ -1,0 +1,265 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "screen",
+        "CanvasBufferSize": 4800,
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "image1",
+            "Width": 320,
+            "Height": 240,
+            "RelativeFilename": "backsmall.png"
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 142,
+            "Y": 24,
+            "Width": 178,
+            "Height": 86,
+            "DataSeed": 777773374,
+            "NumberOfValues": 20,
+            "MaxY": 2000.0,
+            "Precision": "1",
+            "LastIndex": 19,
+            "XAxisScale": 1.0,
+            "GraphType": "GraphScroll",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "FileNameImage": "",
+                "Color": {
+                  "Red": 20,
+                  "Green": 151,
+                  "Blue": 197
+                }
+              }
+            ],
+            "XAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "Interval": 10.0,
+              "LineWidth": 1
+            },
+            "YAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 20,
+                "Green": 151,
+                "Blue": 197
+              },
+              "Interval": 200.0,
+              "LineWidth": 1
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 129,
+            "Y": 14,
+            "Width": 13,
+            "Height": 20,
+            "TextId": "__SingleUse_RZ4A",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 230,
+              "Blue": 230
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1_1",
+            "X": 129,
+            "Y": 100,
+            "Width": 13,
+            "Height": 20,
+            "TextId": "__SingleUse_JOLM",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 230,
+              "Blue": 230
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "irText",
+            "X": 183,
+            "Y": 120,
+            "Width": 97,
+            "Height": 20,
+            "TextId": "__SingleUse_Q3EO",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 247,
+              "Green": 242,
+              "Blue": 242
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_BK3C",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "DigitalClock",
+            "Name": "digitalClock1",
+            "Y": 150,
+            "Width": 320,
+            "Height": 47,
+            "TextColor": {
+              "Red": 9,
+              "Green": 156,
+              "Blue": 235
+            },
+            "TextId": "__SingleUse_12CN",
+            "DisplaySeconds": true,
+            "DisplayLeadingZeroForHourIndicator": true,
+            "UseAmPm": true,
+            "InitialHour": 10,
+            "InitialMinute": 10
+          },
+          {
+            "Type": "TextArea",
+            "Name": "temperature",
+            "X": 6,
+            "Y": 54,
+            "Width": 113,
+            "Height": 27,
+            "TextId": "__SingleUse_5FED",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 193,
+              "Blue": 13
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_G9HS",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea2",
+            "X": 119,
+            "Y": 58,
+            "Width": 20,
+            "Height": 19,
+            "TextId": "__SingleUse_I91Y",
+            "TextRotation": "270",
+            "Color": {
+              "Red": 242,
+              "Green": 233,
+              "Blue": 233
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "dateText",
+            "Y": 211,
+            "Width": 320,
+            "Height": 15,
+            "TextId": "__SingleUse_2JOT",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 242,
+              "Green": 246,
+              "Blue": 247
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_UOYH",
+              "UseBuffer": true,
+              "BufferSize": 30
+            }
+          },
+          {
+            "Type": "Circle",
+            "Name": "circle1",
+            "X": 21,
+            "Y": 27,
+            "Width": 83,
+            "Height": 81,
+            "Color": {
+              "Red": 224,
+              "Green": 193,
+              "Blue": 13
+            },
+            "CenterX": 40.0,
+            "CenterY": 40.0,
+            "Radius": 38.1,
+            "LineWidth": 2.5,
+            "EndAngle": 360.0,
+            "CapPrecision": "Butt"
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "MyApplication",
+    "Resolution": {
+      "Width": 320,
+      "Height": 240
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "screen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 320,
+        "Height": 240
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F446",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../tftTouchTof.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.24.1"
+}
